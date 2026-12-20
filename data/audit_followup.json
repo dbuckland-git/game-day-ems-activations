@@ -1,0 +1,610 @@
+{
+  "nyc_followup": {
+    "earliest": [
+      {
+        "incident_id": "16975942",
+        "incident_datetime": "2005-01-01T00:00:24.000",
+        "initial_call_type": "INJURY",
+        "final_call_type": "INJURY",
+        "borough": "BROOKLYN",
+        "zipcode": "11217"
+      },
+      {
+        "incident_id": "16975943",
+        "incident_datetime": "2005-01-01T00:00:25.000",
+        "initial_call_type": "OTHER",
+        "final_call_type": "CVAC",
+        "borough": "BRONX",
+        "zipcode": "10459"
+      },
+      {
+        "incident_id": "16975945",
+        "incident_datetime": "2005-01-01T00:00:37.000",
+        "initial_call_type": "OBMIS",
+        "final_call_type": "OBMIS",
+        "borough": "MANHATTAN",
+        "zipcode": "10019"
+      }
+    ],
+    "latest": [
+      {
+        "incident_id": "84550510",
+        "incident_datetime": "2026-09-30T23:59:50.000",
+        "initial_call_type": "PD13C",
+        "final_call_type": "PD13C",
+        "borough": "BRONX",
+        "zipcode": "10461"
+      },
+      {
+        "incident_id": "84550509",
+        "incident_datetime": "2026-09-30T23:59:14.000",
+        "initial_call_type": "SICMIN",
+        "final_call_type": "DIFFBR",
+        "borough": "QUEENS",
+        "zipcode": "11433"
+      },
+      {
+        "incident_id": "84550508",
+        "incident_datetime": "2026-09-30T23:58:49.000",
+        "initial_call_type": "MCI77",
+        "final_call_type": "MCI77",
+        "borough": "BROOKLYN",
+        "zipcode": "11201"
+      }
+    ],
+    "by_year": [
+      {
+        "yr": "2005",
+        "n": "1140849"
+      },
+      {
+        "yr": "2006",
+        "n": "1164581"
+      },
+      {
+        "yr": "2007",
+        "n": "1189968"
+      },
+      {
+        "yr": "2008",
+        "n": "1215695"
+      },
+      {
+        "yr": "2009",
+        "n": "1237280"
+      },
+      {
+        "yr": "2010",
+        "n": "1262491"
+      },
+      {
+        "yr": "2011",
+        "n": "1257082"
+      },
+      {
+        "yr": "2012",
+        "n": "1300173"
+      },
+      {
+        "yr": "2013",
+        "n": "1310409"
+      },
+      {
+        "yr": "2014",
+        "n": "1353506"
+      },
+      {
+        "yr": "2015",
+        "n": "1436106"
+      },
+      {
+        "yr": "2016",
+        "n": "1441211"
+      },
+      {
+        "yr": "2017",
+        "n": "1463446"
+      },
+      {
+        "yr": "2018",
+        "n": "1530922"
+      },
+      {
+        "yr": "2019",
+        "n": "1533251"
+      },
+      {
+        "yr": "2020",
+        "n": "1412701"
+      },
+      {
+        "yr": "2021",
+        "n": "1491454"
+      },
+      {
+        "yr": "2022",
+        "n": "1583531"
+      },
+      {
+        "yr": "2023",
+        "n": "1617839"
+      },
+      {
+        "yr": "2024",
+        "n": "1630447"
+      },
+      {
+        "yr": "2025",
+        "n": "1612273"
+      },
+      {
+        "yr": "2026",
+        "n": "1204552"
+      }
+    ]
+  },
+  "milwaukee_followup": {
+    "2023_targeted_codes": [
+      {
+        "Final_Call_for_Service_Type": "M.V.A. with injuries (29B01)",
+        "n": 1733
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain age over 35 (10C04)",
+        "n": 1371
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain with difficulty breathing (10C01)",
+        "n": 1334
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain with diaphoresis (10D04)",
+        "n": 1184
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain with difficulty breathing (10D02)",
+        "n": 1123
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. (29B05)",
+        "n": 1053
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain with M.I. or angina history (10D05)",
+        "n": 707
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. (29B05U)",
+        "n": 664
+      },
+      {
+        "Final_Call_for_Service_Type": "Respiratory Arrest (9E01)",
+        "n": 642
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain age under 35 breathing normally (10A01)",
+        "n": 445
+      },
+      {
+        "Final_Call_for_Service_Type": "{60} Assault with possible serious injury: 4B01A",
+        "n": 412
+      },
+      {
+        "Final_Call_for_Service_Type": "Syncope with cardiac history age over 35 (31C02)",
+        "n": 367
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain with altered l.o.c. (10D01)",
+        "n": 270
+      },
+      {
+        "Final_Call_for_Service_Type": "Assault with altered l.o.c. (4D03A)",
+        "n": 193
+      },
+      {
+        "Final_Call_for_Service_Type": "Heart Problems (19C07)",
+        "n": 163
+      },
+      {
+        "Final_Call_for_Service_Type": "{60} Assault: 4B03A",
+        "n": 161
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. with injuries (29B01U)",
+        "n": 140
+      },
+      {
+        "Final_Call_for_Service_Type": "Assault with uncontrolled bleed (4B02A)",
+        "n": 131
+      },
+      {
+        "Final_Call_for_Service_Type": "Heart Problems with cardiac history (19C04)",
+        "n": 128
+      },
+      {
+        "Final_Call_for_Service_Type": "Assault with chest or neck injury and difficulty breathing (4D04A)",
+        "n": 124
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain age over 35 (19C03)",
+        "n": 107
+      },
+      {
+        "Final_Call_for_Service_Type": "{60} Assault Minor Injury: 4A02A",
+        "n": 93
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with altered l.o.c. (28C01L)",
+        "n": 89
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA no injuries reported (29A02)",
+        "n": 87
+      },
+      {
+        "Final_Call_for_Service_Type": "Assault multiple victims (4D05A)",
+        "n": 82
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with numbness or weakness (28C04L)",
+        "n": 80
+      },
+      {
+        "Final_Call_for_Service_Type": "Seizure hx of stroke or brain tumor seizure history(12C05E)",
+        "n": 75
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with difficulty breathing (28C02L)",
+        "n": 74
+      },
+      {
+        "Final_Call_for_Service_Type": "Narcotic/Opioid arrest (23E01A)",
+        "n": 74
+      },
+      {
+        "Final_Call_for_Service_Type": "{60} Assault minor injury: 4A01A",
+        "n": 73
+      },
+      {
+        "Final_Call_for_Service_Type": "Sexual Assault (4B03S)",
+        "n": 66
+      },
+      {
+        "Final_Call_for_Service_Type": "Syncope with cardiac history age under 35 (31A02)",
+        "n": 64
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. unknown status multiple patients (29B05V)",
+        "n": 61
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA Unconscious (29D07)",
+        "n": 56
+      },
+      {
+        "Final_Call_for_Service_Type": "Possible stroke (28C12U)",
+        "n": 51
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke with altered l.o.c. (28C01U)",
+        "n": 47
+      },
+      {
+        "Final_Call_for_Service_Type": "Assault unconscious (4D02A)",
+        "n": 45
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. with uncontrolled bleed (29B02)",
+        "n": 44
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke with speech deficit (28C03U)",
+        "n": 39
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. with hazard (29B03)",
+        "n": 38
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with speech deficit (28C03L)",
+        "n": 38
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke with numbness or weakness (28C04U)",
+        "n": 33
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA Arrest (29D06)",
+        "n": 33
+      },
+      {
+        "Final_Call_for_Service_Type": "Abnormal Heart Rate (19C06)",
+        "n": 33
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with difficulty breathing (28C02G)",
+        "n": 31
+      },
+      {
+        "Final_Call_for_Service_Type": "Overdose Arrest (23D01A)",
+        "n": 31
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with paralysis or facial droop (28C05L)",
+        "n": 29
+      },
+      {
+        "Final_Call_for_Service_Type": "Sexual Assault Minor Injury (4A02S)",
+        "n": 27
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA no injuries reported (29A02V)",
+        "n": 27
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA High Velocity Impact (29D03)",
+        "n": 26
+      },
+      {
+        "Final_Call_for_Service_Type": "Narcotic/Opioid arrest (23E01I)",
+        "n": 25
+      },
+      {
+        "Final_Call_for_Service_Type": "Sexual Assault with possible serious injury (4B01S)",
+        "n": 25
+      },
+      {
+        "Final_Call_for_Service_Type": "Assault minor injury over 6 hours (4A03A)",
+        "n": 25
+      },
+      {
+        "Final_Call_for_Service_Type": "{60} Heart Problems: 19A01",
+        "n": 24
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with numbness or weakness (28C04G)",
+        "n": 24
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. (29A00)",
+        "n": 23
+      },
+      {
+        "Final_Call_for_Service_Type": "Shooting Arrest (27D01G)",
+        "n": 22
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. no injuries (29O01)",
+        "n": 22
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with stroke history (28C09L)",
+        "n": 21
+      },
+      {
+        "Final_Call_for_Service_Type": "Fall with chest or neck injury and difficulty breathing (17D05)",
+        "n": 21
+      },
+      {
+        "Final_Call_for_Service_Type": "Sexual Assault minor injury over 6 hours (4A03S)",
+        "n": 20
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke with difficulty breathing (28C02U)",
+        "n": 19
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke with stroke history (28C09U)",
+        "n": 19
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with altered l.o.c. (28C01G)",
+        "n": 18
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. with altered l.o.c. (29D09)",
+        "n": 17
+      },
+      {
+        "Final_Call_for_Service_Type": "Possible stroke (28C11U)",
+        "n": 17
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. (29A00U)",
+        "n": 16
+      },
+      {
+        "Final_Call_for_Service_Type": "Seizure hx of stroke or brain tumor (12C05)",
+        "n": 16
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with paralysis or facial droop (28C05G)",
+        "n": 15
+      },
+      {
+        "Final_Call_for_Service_Type": "{60} Chest Pain age under 35: 19A02",
+        "n": 15
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA Not Alert trouble breathing (29D08)",
+        "n": 15
+      },
+      {
+        "Final_Call_for_Service_Type": "Possible stroke (28C11L)",
+        "n": 14
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with altered l.o.c. (28C01J)",
+        "n": 14
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest or Neck Injury with difficulty breathing (30D04)",
+        "n": 13
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke with paralysis or facial droop (28C05U)",
+        "n": 12
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with loss of coordination (28C06L)",
+        "n": 12
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. minor injury (29A01)",
+        "n": 12
+      },
+      {
+        "Final_Call_for_Service_Type": "Sexual Assault with altered l.o.c. (4D03S)",
+        "n": 11
+      },
+      {
+        "Final_Call_for_Service_Type": "Possible stroke (28C11G)",
+        "n": 11
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain with cocaine (10C02)",
+        "n": 11
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke with loss of coordination (28C06U)",
+        "n": 11
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with vision problems (28C07L)",
+        "n": 10
+      },
+      {
+        "Final_Call_for_Service_Type": "Chest Pain with cyanosis (10D03)",
+        "n": 9
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. with hazard (29B03U)",
+        "n": 8
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with speech deficit (28C03G)",
+        "n": 7
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with speech deficit (28C03J)",
+        "n": 7
+      },
+      {
+        "Final_Call_for_Service_Type": "M.V.A. with uncontrolled bleed multiple patients (29B02V)",
+        "n": 7
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA no injuries reported (29A02U)",
+        "n": 7
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with stroke history (28C09G)",
+        "n": 7
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with loss of coordination (28C06G)",
+        "n": 5
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with numbness or weakness (28C04C)",
+        "n": 5
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with altered l.o.c. (28C01C)",
+        "n": 5
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with severe headache (28C08L)",
+        "n": 5
+      },
+      {
+        "Final_Call_for_Service_Type": "Fall Arrest (17D02)",
+        "n": 5
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with altered l.o.c. (28C01K)",
+        "n": 5
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA Arrest (29D06U)",
+        "n": 4
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke under 3 hours with numbness or weakness (28C04J)",
+        "n": 4
+      },
+      {
+        "Final_Call_for_Service_Type": "Stroke over 3 hours with difficulty breathing (28C02K)",
+        "n": 4
+      },
+      {
+        "Final_Call_for_Service_Type": "MVA Unconscious (29D07V)",
+        "n": 4
+      },
+      {
+        "Final_Call_for_Service_Type": "Sexual Assault with uncontrolled bleed (4B02S)",
+        "n": 4
+      }
+    ]
+  },
+  "minneapolis_followup": {
+    "fire_err": "The read operation timed out"
+  },
+  "sandiego_followup": {
+    "data_json_err": "HTTP Error 404: Not Found"
+  },
+  "cincinnati_followup": {
+    "cardiac_stroke_groups": [
+      {
+        "cfd_incident_type_group": "CHEST PAIN / CHEST DISCOMFORT (NON-TRAUMATIC)",
+        "cfd_incident_type": "ALS",
+        "n": "31452"
+      },
+      {
+        "cfd_incident_type_group": "STROKE (CVA) / TRANSIENT ISCHEMIC ATTACK (TIA)",
+        "cfd_incident_type": "ALS",
+        "n": "7723"
+      },
+      {
+        "cfd_incident_type_group": "HEART PROBLEM / A.I.C.D",
+        "cfd_incident_type": "ALS",
+        "n": "6352"
+      },
+      {
+        "cfd_incident_type_group": "CARDIAC OR RESPIRATORY ARREST / DEATH",
+        "cfd_incident_type": "ALS",
+        "n": "5181"
+      },
+      {
+        "cfd_incident_type_group": "CHEST PAIN / CHEST DISCOMFORT (NON-TRAUMATIC)",
+        "cfd_incident_type": "BLS",
+        "n": "2481"
+      },
+      {
+        "cfd_incident_type_group": "CHEST PAIN/CHEST DISCOMFORT (NON-TRAUMATIC)",
+        "cfd_incident_type": "ALS",
+        "n": "1294"
+      },
+      {
+        "cfd_incident_type_group": "HEART PROBLEM / A.I.C.D",
+        "cfd_incident_type": "BLS",
+        "n": "328"
+      },
+      {
+        "cfd_incident_type_group": "STROKE (CVA) / TRANSIENT ISCHEMIC ATTACK (TIA)",
+        "cfd_incident_type": "BLS",
+        "n": "136"
+      },
+      {
+        "cfd_incident_type_group": "CHEST PAIN/CHEST DISCOMFORT (NON-TRAUMATIC)",
+        "cfd_incident_type": "BLS",
+        "n": "102"
+      },
+      {
+        "cfd_incident_type_group": "CARDIAC OR RESPIRATORY ARREST/DEATH",
+        "cfd_incident_type": "ALS",
+        "n": "8"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, code, or aggregated panels, please cite it as below."
+type: software
+title: "Acute Cardiovascular, Cerebrovascular, and Behavioral Emergency Medical Services Activations During Major U.S. Professional Sporting Events: A Multi-City Time-Stratified Case-Crossover Analysis"
+authors:
+  - family-names: Buckland
+    given-names: Daniel M.
+    orcid: "https://orcid.org/0000-0001-5274-3840"
+date-released: "2026-12-20"
+repository-code: "https://github.com/dbuckland-git/game-day-ems-activations"
+url: "https://dbuckland-git.github.io/game-day-ems-activations/"
+license: MIT
+keywords:
+  - emergency medical services
+  - prehospital care
+  - sports events
+  - Super Bowl
+  - case-crossover
+  - cardiac arrest
+  - acute coronary syndrome
+  - stroke

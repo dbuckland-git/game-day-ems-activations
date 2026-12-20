@@ -1,0 +1,12 @@
+# Raw downloaded municipal CAD archives and intermediate caches (re-fetchable via scripts/)
+data/raw/ems/
+data/raw/schedules/cache/
+data/processed/ems_hourly_counts.csv
+
+# Python and OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+.DS_Store
+Thumbs.db

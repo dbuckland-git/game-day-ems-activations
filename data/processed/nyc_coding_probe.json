@@ -1,0 +1,818 @@
+{
+  "2015": {
+    "distinct_count": 102,
+    "top35": [
+      {
+        "initial_call_type": "SICK",
+        "n": "222359"
+      },
+      {
+        "initial_call_type": "INJURY",
+        "n": "188187"
+      },
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "142412"
+      },
+      {
+        "initial_call_type": "EDP",
+        "n": "111243"
+      },
+      {
+        "initial_call_type": "DRUG",
+        "n": "95687"
+      },
+      {
+        "initial_call_type": "UNC",
+        "n": "84396"
+      },
+      {
+        "initial_call_type": "UNKNOW",
+        "n": "78314"
+      },
+      {
+        "initial_call_type": "ABDPN",
+        "n": "64722"
+      },
+      {
+        "initial_call_type": "CARD",
+        "n": "47247"
+      },
+      {
+        "initial_call_type": "MVAINJ",
+        "n": "44584"
+      },
+      {
+        "initial_call_type": "INJMAJ",
+        "n": "34407"
+      },
+      {
+        "initial_call_type": "STATEP",
+        "n": "26702"
+      },
+      {
+        "initial_call_type": "ALTMEN",
+        "n": "24536"
+      },
+      {
+        "initial_call_type": "PEDSTR",
+        "n": "23548"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "22911"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "20080"
+      },
+      {
+        "initial_call_type": "ASTHMB",
+        "n": "19748"
+      },
+      {
+        "initial_call_type": "OTHER",
+        "n": "18530"
+      },
+      {
+        "initial_call_type": "INJMIN",
+        "n": "15115"
+      },
+      {
+        "initial_call_type": "SEIZR",
+        "n": "13912"
+      },
+      {
+        "initial_call_type": "INBLED",
+        "n": "12790"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "12272"
+      },
+      {
+        "initial_call_type": "SICPED",
+        "n": "10836"
+      },
+      {
+        "initial_call_type": "OBMAJ",
+        "n": "9559"
+      },
+      {
+        "initial_call_type": "OBLAB",
+        "n": "8073"
+      },
+      {
+        "initial_call_type": "ANAPH",
+        "n": "7835"
+      },
+      {
+        "initial_call_type": "STAB",
+        "n": "7448"
+      },
+      {
+        "initial_call_type": "TRAUMA",
+        "n": "6091"
+      },
+      {
+        "initial_call_type": "CVA",
+        "n": "5859"
+      },
+      {
+        "initial_call_type": "INJALS",
+        "n": "5396"
+      },
+      {
+        "initial_call_type": "SICMIN",
+        "n": "4075"
+      },
+      {
+        "initial_call_type": "SHOT",
+        "n": "3676"
+      },
+      {
+        "initial_call_type": "PD13",
+        "n": "3653"
+      },
+      {
+        "initial_call_type": "GYNHEM",
+        "n": "3546"
+      },
+      {
+        "initial_call_type": "HYPTN",
+        "n": "2915"
+      }
+    ],
+    "cardiac_resp_stroke_codes": [
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "142412"
+      },
+      {
+        "initial_call_type": "CARD",
+        "n": "47247"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "22911"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "20080"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "12272"
+      },
+      {
+        "initial_call_type": "CVA",
+        "n": "5859"
+      },
+      {
+        "initial_call_type": "RESPFC",
+        "n": "153"
+      },
+      {
+        "initial_call_type": "CARDFC",
+        "n": "45"
+      },
+      {
+        "initial_call_type": "DOA",
+        "n": "5"
+      },
+      {
+        "initial_call_type": "CVAFC",
+        "n": "4"
+      },
+      {
+        "initial_call_type": "CVACFC",
+        "n": "2"
+      },
+      {
+        "initial_call_type": "RESPFT",
+        "n": "1"
+      },
+      {
+        "initial_call_type": "DDOA",
+        "n": "1"
+      }
+    ]
+  },
+  "2018": {
+    "distinct_count": 91,
+    "top35": [
+      {
+        "initial_call_type": "SICK",
+        "n": "226853"
+      },
+      {
+        "initial_call_type": "INJURY",
+        "n": "184686"
+      },
+      {
+        "initial_call_type": "EDP",
+        "n": "140088"
+      },
+      {
+        "initial_call_type": "UNKNOW",
+        "n": "118951"
+      },
+      {
+        "initial_call_type": "DRUG",
+        "n": "101615"
+      },
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "95908"
+      },
+      {
+        "initial_call_type": "UNC",
+        "n": "79104"
+      },
+      {
+        "initial_call_type": "CARDBR",
+        "n": "70584"
+      },
+      {
+        "initial_call_type": "CARD",
+        "n": "54761"
+      },
+      {
+        "initial_call_type": "ABDPN",
+        "n": "53909"
+      },
+      {
+        "initial_call_type": "MVAINJ",
+        "n": "46631"
+      },
+      {
+        "initial_call_type": "INJMAJ",
+        "n": "46599"
+      },
+      {
+        "initial_call_type": "STATEP",
+        "n": "25832"
+      },
+      {
+        "initial_call_type": "PEDSTR",
+        "n": "22535"
+      },
+      {
+        "initial_call_type": "ALTMEN",
+        "n": "21718"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "18734"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "18321"
+      },
+      {
+        "initial_call_type": "SICMIN",
+        "n": "15824"
+      },
+      {
+        "initial_call_type": "ASTHMB",
+        "n": "13011"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "12983"
+      },
+      {
+        "initial_call_type": "SEIZR",
+        "n": "12946"
+      },
+      {
+        "initial_call_type": "INBLED",
+        "n": "11637"
+      },
+      {
+        "initial_call_type": "OTHER",
+        "n": "11055"
+      },
+      {
+        "initial_call_type": "INJMIN",
+        "n": "10128"
+      },
+      {
+        "initial_call_type": "SICPED",
+        "n": "9434"
+      },
+      {
+        "initial_call_type": "ANAPH",
+        "n": "8457"
+      },
+      {
+        "initial_call_type": "OBLAB",
+        "n": "7462"
+      },
+      {
+        "initial_call_type": "EDPC",
+        "n": "7450"
+      },
+      {
+        "initial_call_type": "SICKFC",
+        "n": "7359"
+      },
+      {
+        "initial_call_type": "CVA",
+        "n": "6313"
+      },
+      {
+        "initial_call_type": "STAB",
+        "n": "6270"
+      },
+      {
+        "initial_call_type": "TRAUMA",
+        "n": "5880"
+      },
+      {
+        "initial_call_type": "HYPTN",
+        "n": "5784"
+      },
+      {
+        "initial_call_type": "OBMAJ",
+        "n": "5521"
+      },
+      {
+        "initial_call_type": "GYNHEM",
+        "n": "3729"
+      }
+    ],
+    "cardiac_resp_stroke_codes": [
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "95908"
+      },
+      {
+        "initial_call_type": "CARDBR",
+        "n": "70584"
+      },
+      {
+        "initial_call_type": "CARD",
+        "n": "54761"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "18734"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "18321"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "12983"
+      },
+      {
+        "initial_call_type": "CVA",
+        "n": "6313"
+      },
+      {
+        "initial_call_type": "RESPFC",
+        "n": "3221"
+      },
+      {
+        "initial_call_type": "CARDFC",
+        "n": "6"
+      },
+      {
+        "initial_call_type": "DOA",
+        "n": "5"
+      }
+    ]
+  },
+  "2023": {
+    "distinct_count": 152,
+    "top35": [
+      {
+        "initial_call_type": "INJURY",
+        "n": "197296"
+      },
+      {
+        "initial_call_type": "SICK",
+        "n": "184653"
+      },
+      {
+        "initial_call_type": "UNKNOW",
+        "n": "157829"
+      },
+      {
+        "initial_call_type": "EDP",
+        "n": "98635"
+      },
+      {
+        "initial_call_type": "UNC",
+        "n": "95749"
+      },
+      {
+        "initial_call_type": "DRUG",
+        "n": "88939"
+      },
+      {
+        "initial_call_type": "CARD",
+        "n": "75760"
+      },
+      {
+        "initial_call_type": "CARDBR",
+        "n": "68355"
+      },
+      {
+        "initial_call_type": "ABDPN",
+        "n": "62892"
+      },
+      {
+        "initial_call_type": "EDPC",
+        "n": "57475"
+      },
+      {
+        "initial_call_type": "INJMAJ",
+        "n": "50881"
+      },
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "48746"
+      },
+      {
+        "initial_call_type": "MVAINJ",
+        "n": "44723"
+      },
+      {
+        "initial_call_type": "CDBRFC",
+        "n": "27198"
+      },
+      {
+        "initial_call_type": "STATEP",
+        "n": "26937"
+      },
+      {
+        "initial_call_type": "PEDSTR",
+        "n": "26748"
+      },
+      {
+        "initial_call_type": "ALTMEN",
+        "n": "24250"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "20881"
+      },
+      {
+        "initial_call_type": "OTHER",
+        "n": "18705"
+      },
+      {
+        "initial_call_type": "DIFFFC",
+        "n": "18063"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "17834"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "16279"
+      },
+      {
+        "initial_call_type": "SICKFC",
+        "n": "11437"
+      },
+      {
+        "initial_call_type": "INBLED",
+        "n": "11176"
+      },
+      {
+        "initial_call_type": "EDPM",
+        "n": "10970"
+      },
+      {
+        "initial_call_type": "INJMIN",
+        "n": "10786"
+      },
+      {
+        "initial_call_type": "SEIZR",
+        "n": "9796"
+      },
+      {
+        "initial_call_type": "SICMIN",
+        "n": "8393"
+      },
+      {
+        "initial_call_type": "STAB",
+        "n": "8286"
+      },
+      {
+        "initial_call_type": "ANAPH",
+        "n": "7851"
+      },
+      {
+        "initial_call_type": "ASTHMB",
+        "n": "7158"
+      },
+      {
+        "initial_call_type": "TRAUMA",
+        "n": "5682"
+      },
+      {
+        "initial_call_type": "SICPED",
+        "n": "5574"
+      },
+      {
+        "initial_call_type": "ABDPFC",
+        "n": "5530"
+      },
+      {
+        "initial_call_type": "OBLAB",
+        "n": "5328"
+      }
+    ],
+    "cardiac_resp_stroke_codes": [
+      {
+        "initial_call_type": "CARD",
+        "n": "75760"
+      },
+      {
+        "initial_call_type": "CARDBR",
+        "n": "68355"
+      },
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "48746"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "20881"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "17834"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "16279"
+      },
+      {
+        "initial_call_type": "CARDFC",
+        "n": "3711"
+      },
+      {
+        "initial_call_type": "CVA",
+        "n": "3694"
+      },
+      {
+        "initial_call_type": "RESPFC",
+        "n": "3604"
+      },
+      {
+        "initial_call_type": "CVACFC",
+        "n": "775"
+      },
+      {
+        "initial_call_type": "CVAFC",
+        "n": "238"
+      },
+      {
+        "initial_call_type": "CARDRF",
+        "n": "89"
+      },
+      {
+        "initial_call_type": "CVACRF",
+        "n": "26"
+      },
+      {
+        "initial_call_type": "T-CARD",
+        "n": "23"
+      },
+      {
+        "initial_call_type": "RESPRF",
+        "n": "9"
+      },
+      {
+        "initial_call_type": "CVARF",
+        "n": "6"
+      },
+      {
+        "initial_call_type": "DOA",
+        "n": "6"
+      },
+      {
+        "initial_call_type": "T-CVAC",
+        "n": "3"
+      },
+      {
+        "initial_call_type": "CARDFT",
+        "n": "1"
+      },
+      {
+        "initial_call_type": "RESPFT",
+        "n": "1"
+      },
+      {
+        "initial_call_type": "CVACFT",
+        "n": "1"
+      }
+    ]
+  },
+  "2024": {
+    "distinct_count": 121,
+    "top35": [
+      {
+        "initial_call_type": "INJURY",
+        "n": "196364"
+      },
+      {
+        "initial_call_type": "SICK",
+        "n": "182868"
+      },
+      {
+        "initial_call_type": "UNKNOW",
+        "n": "157040"
+      },
+      {
+        "initial_call_type": "CARDBR",
+        "n": "110390"
+      },
+      {
+        "initial_call_type": "UNC",
+        "n": "97143"
+      },
+      {
+        "initial_call_type": "DRUG",
+        "n": "86522"
+      },
+      {
+        "initial_call_type": "CARD",
+        "n": "83940"
+      },
+      {
+        "initial_call_type": "EDP",
+        "n": "78052"
+      },
+      {
+        "initial_call_type": "ABDPN",
+        "n": "71887"
+      },
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "67348"
+      },
+      {
+        "initial_call_type": "EDPC",
+        "n": "64429"
+      },
+      {
+        "initial_call_type": "INJMAJ",
+        "n": "57863"
+      },
+      {
+        "initial_call_type": "MVAINJ",
+        "n": "44578"
+      },
+      {
+        "initial_call_type": "ALTMEN",
+        "n": "29316"
+      },
+      {
+        "initial_call_type": "STATEP",
+        "n": "28691"
+      },
+      {
+        "initial_call_type": "PEDSTR",
+        "n": "25863"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "22634"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "19870"
+      },
+      {
+        "initial_call_type": "OTHER",
+        "n": "19553"
+      },
+      {
+        "initial_call_type": "SICMIN",
+        "n": "18433"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "14810"
+      },
+      {
+        "initial_call_type": "EDPM",
+        "n": "13057"
+      },
+      {
+        "initial_call_type": "INBLED",
+        "n": "12986"
+      },
+      {
+        "initial_call_type": "INJMIN",
+        "n": "12615"
+      },
+      {
+        "initial_call_type": "SEIZR",
+        "n": "10729"
+      },
+      {
+        "initial_call_type": "ANAPH",
+        "n": "10242"
+      },
+      {
+        "initial_call_type": "ASTHMB",
+        "n": "8994"
+      },
+      {
+        "initial_call_type": "STAB",
+        "n": "8298"
+      },
+      {
+        "initial_call_type": "SICPED",
+        "n": "7513"
+      },
+      {
+        "initial_call_type": "TRAUMA",
+        "n": "5197"
+      },
+      {
+        "initial_call_type": "OBLAB",
+        "n": "4973"
+      },
+      {
+        "initial_call_type": "PD13C",
+        "n": "4917"
+      },
+      {
+        "initial_call_type": "OBMAJ",
+        "n": "4114"
+      },
+      {
+        "initial_call_type": "GYNHEM",
+        "n": "3985"
+      },
+      {
+        "initial_call_type": "CVA",
+        "n": "3952"
+      }
+    ],
+    "cardiac_resp_stroke_codes": [
+      {
+        "initial_call_type": "CARDBR",
+        "n": "110390"
+      },
+      {
+        "initial_call_type": "CARD",
+        "n": "83940"
+      },
+      {
+        "initial_call_type": "DIFFBR",
+        "n": "67348"
+      },
+      {
+        "initial_call_type": "ARREST",
+        "n": "22634"
+      },
+      {
+        "initial_call_type": "CVAC",
+        "n": "19870"
+      },
+      {
+        "initial_call_type": "RESPIR",
+        "n": "14810"
+      },
+      {
+        "initial_call_type": "CVA",
+        "n": "3952"
+      },
+      {
+        "initial_call_type": "T-CARD",
+        "n": "33"
+      },
+      {
+        "initial_call_type": "CARDFC",
+        "n": "15"
+      },
+      {
+        "initial_call_type": "DOA",
+        "n": "14"
+      },
+      {
+        "initial_call_type": "RESPFC",
+        "n": "6"
+      },
+      {
+        "initial_call_type": "T-CVAC",
+        "n": "3"
+      },
+      {
+        "initial_call_type": "CVACFC",
+        "n": "2"
+      }
+    ]
+  }
+}

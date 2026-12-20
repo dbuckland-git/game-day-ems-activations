@@ -1,0 +1,1753 @@
+{
+  "games": {
+    "cincinnati|MLB": {
+      "total": 1649,
+      "regular": 1645,
+      "playoff": 4,
+      "super_bowl": 0,
+      "home": 822,
+      "away": 827,
+      "won": 743,
+      "lost": 906,
+      "close": 765,
+      "ot": 142
+    },
+    "cincinnati|NFL": {
+      "total": 188,
+      "regular": 179,
+      "playoff": 9,
+      "super_bowl": 1,
+      "home": 93,
+      "away": 95,
+      "won": 88,
+      "lost": 98,
+      "close": 98,
+      "ot": 15
+    },
+    "milwaukee|MLB": {
+      "total": 1693,
+      "regular": 1662,
+      "playoff": 31,
+      "super_bowl": 0,
+      "home": 854,
+      "away": 839,
+      "won": 905,
+      "lost": 788,
+      "close": 828,
+      "ot": 151
+    },
+    "milwaukee|NBA": {
+      "total": 980,
+      "regular": 885,
+      "playoff": 95,
+      "super_bowl": 0,
+      "home": 494,
+      "away": 486,
+      "won": 575,
+      "lost": 405,
+      "close": 237,
+      "ot": 52
+    },
+    "milwaukee|NFL": {
+      "total": 195,
+      "regular": 180,
+      "playoff": 15,
+      "super_bowl": 0,
+      "home": 96,
+      "away": 99,
+      "won": 116,
+      "lost": 77,
+      "close": 106,
+      "ot": 13
+    },
+    "minneapolis|MLB": {
+      "total": 1650,
+      "regular": 1638,
+      "playoff": 12,
+      "super_bowl": 0,
+      "home": 826,
+      "away": 824,
+      "won": 815,
+      "lost": 835,
+      "close": 754,
+      "ot": 146
+    },
+    "minneapolis|NBA": {
+      "total": 925,
+      "regular": 878,
+      "playoff": 47,
+      "super_bowl": 0,
+      "home": 463,
+      "away": 462,
+      "won": 432,
+      "lost": 493,
+      "close": 283,
+      "ot": 60
+    },
+    "minneapolis|NFL": {
+      "total": 187,
+      "regular": 180,
+      "playoff": 7,
+      "super_bowl": 0,
+      "home": 92,
+      "away": 95,
+      "won": 109,
+      "lost": 77,
+      "close": 103,
+      "ot": 12
+    },
+    "minneapolis|NHL": {
+      "total": 924,
+      "regular": 869,
+      "playoff": 55,
+      "super_bowl": 0,
+      "home": 464,
+      "away": 460,
+      "won": 493,
+      "lost": 431,
+      "close": 396,
+      "ot": 198
+    },
+    "national_sb|NFL": {
+      "total": 11,
+      "regular": 0,
+      "playoff": 11,
+      "super_bowl": 11,
+      "home": 0,
+      "away": 11,
+      "won": 5,
+      "lost": 6,
+      "close": 6,
+      "ot": 2
+    },
+    "nyc|MLB": {
+      "total": 3337,
+      "regular": 3243,
+      "playoff": 94,
+      "super_bowl": 0,
+      "home": 1662,
+      "away": 1675,
+      "won": 1798,
+      "lost": 1539,
+      "close": 1565,
+      "ot": 281
+    },
+    "nyc|NBA": {
+      "total": 1839,
+      "regular": 1757,
+      "playoff": 82,
+      "super_bowl": 0,
+      "home": 923,
+      "away": 916,
+      "won": 800,
+      "lost": 1039,
+      "close": 532,
+      "ot": 105
+    },
+    "nyc|NFL": {
+      "total": 363,
+      "regular": 360,
+      "playoff": 3,
+      "super_bowl": 0,
+      "home": 180,
+      "away": 183,
+      "won": 120,
+      "lost": 242,
+      "close": 195,
+      "ot": 20
+    },
+    "nyc|NHL": {
+      "total": 1896,
+      "regular": 1736,
+      "playoff": 160,
+      "super_bowl": 0,
+      "home": 943,
+      "away": 953,
+      "won": 982,
+      "lost": 914,
+      "close": 836,
+      "ot": 425
+    }
+  },
+  "weather": {
+    "days_per_city": {
+      "nyc": 4018,
+      "cincinnati": 4018,
+      "minneapolis": 4018,
+      "milwaukee": 4018
+    },
+    "missing_temp_mean": {}
+  },
+  "holidays_count": 139,
+  "panel_hourly": {
+    "duplicate_keys": 0,
+    "missing_weather_rows": 0,
+    "missing_lag_weather_rows": 0,
+    "win_loss_collisions": 0,
+    "cities": {
+      "cincinnati": {
+        "hours": 96421,
+        "dst_fall_back_2hr_rows": 11,
+        "zero_call_hours": 508,
+        "circadian_peak_hour": {
+          "hour": 15,
+          "mean_all_ems": 10.2
+        },
+        "circadian_trough_hour": {
+          "hour": 5,
+          "mean_all_ems": 3.85
+        },
+        "yearly_totals": {
+          "2015": {
+            "cardiac_chest_pain": 4750,
+            "cardiac_arrest": 556,
+            "stroke_cva": 900,
+            "trauma_intox_control": 8901,
+            "low_acuity_control": 9701,
+            "all_ems": 60571
+          },
+          "2016": {
+            "cardiac_chest_pain": 4714,
+            "cardiac_arrest": 362,
+            "stroke_cva": 870,
+            "trauma_intox_control": 10099,
+            "low_acuity_control": 9881,
+            "all_ems": 62351
+          },
+          "2017": {
+            "cardiac_chest_pain": 4959,
+            "cardiac_arrest": 485,
+            "stroke_cva": 892,
+            "trauma_intox_control": 11622,
+            "low_acuity_control": 10336,
+            "all_ems": 66175
+          },
+          "2018": {
+            "cardiac_chest_pain": 5178,
+            "cardiac_arrest": 471,
+            "stroke_cva": 855,
+            "trauma_intox_control": 10466,
+            "low_acuity_control": 11018,
+            "all_ems": 66786
+          },
+          "2019": {
+            "cardiac_chest_pain": 4939,
+            "cardiac_arrest": 500,
+            "stroke_cva": 832,
+            "trauma_intox_control": 10252,
+            "low_acuity_control": 11750,
+            "all_ems": 67960
+          },
+          "2020": {
+            "cardiac_chest_pain": 4114,
+            "cardiac_arrest": 620,
+            "stroke_cva": 880,
+            "trauma_intox_control": 10527,
+            "low_acuity_control": 8509,
+            "all_ems": 65574
+          },
+          "2021": {
+            "cardiac_chest_pain": 4872,
+            "cardiac_arrest": 652,
+            "stroke_cva": 986,
+            "trauma_intox_control": 10248,
+            "low_acuity_control": 12087,
+            "all_ems": 70032
+          },
+          "2022": {
+            "cardiac_chest_pain": 5361,
+            "cardiac_arrest": 816,
+            "stroke_cva": 986,
+            "trauma_intox_control": 9225,
+            "low_acuity_control": 12757,
+            "all_ems": 70216
+          },
+          "2023": {
+            "cardiac_chest_pain": 5302,
+            "cardiac_arrest": 1180,
+            "stroke_cva": 1024,
+            "trauma_intox_control": 8932,
+            "low_acuity_control": 13276,
+            "all_ems": 72440
+          },
+          "2024": {
+            "cardiac_chest_pain": 5508,
+            "cardiac_arrest": 1196,
+            "stroke_cva": 1098,
+            "trauma_intox_control": 10656,
+            "low_acuity_control": 14337,
+            "all_ems": 72550
+          },
+          "2025": {
+            "cardiac_chest_pain": 5677,
+            "cardiac_arrest": 1146,
+            "stroke_cva": 1164,
+            "trauma_intox_control": 10095,
+            "low_acuity_control": 14672,
+            "all_ems": 73636
+          }
+        },
+        "stratum_identifiability": {
+          "any_in_game": {
+            "total_strata": 22176,
+            "informative": 3137,
+            "all_exposed": 368
+          },
+          "nfl_in_game": {
+            "total_strata": 22176,
+            "informative": 417,
+            "all_exposed": 19
+          },
+          "playoff_in_game": {
+            "total_strata": 22176,
+            "informative": 46,
+            "all_exposed": 0
+          }
+        },
+        "totals": {
+          "cardiac_chest_pain": 55374,
+          "cardiac_arrest": 7984,
+          "stroke_cva": 10487,
+          "trauma_intox_control": 111023,
+          "low_acuity_control": 128324,
+          "all_ems": 748291
+        },
+        "nostad_totals": {
+          "cardiac_chest_pain": 52599,
+          "cardiac_arrest": 7699,
+          "stroke_cva": 10210,
+          "trauma_intox_control": 104682,
+          "low_acuity_control": 122268,
+          "all_ems": 707202
+        },
+        "crude_rate_ratios": {
+          "in_game": {
+            "cardiac_chest_pain": {
+              "window_hours": 7298.0,
+              "window_mean": 0.6317,
+              "baseline_mean": 0.5672,
+              "crude_rr": 1.1137
+            },
+            "cardiac_arrest": {
+              "window_hours": 7298.0,
+              "window_mean": 0.0966,
+              "baseline_mean": 0.0815,
+              "crude_rr": 1.186
+            },
+            "stroke_cva": {
+              "window_hours": 7298.0,
+              "window_mean": 0.1207,
+              "baseline_mean": 0.1084,
+              "crude_rr": 1.1135
+            },
+            "trauma_intox_control": {
+              "window_hours": 7298.0,
+              "window_mean": 1.5867,
+              "baseline_mean": 1.0703,
+              "crude_rr": 1.4825
+            },
+            "low_acuity_control": {
+              "window_hours": 7298.0,
+              "window_mean": 1.4995,
+              "baseline_mean": 1.3083,
+              "crude_rr": 1.1461
+            },
+            "all_ems": {
+              "window_hours": 7298.0,
+              "window_mean": 9.5523,
+              "baseline_mean": 7.4722,
+              "crude_rr": 1.2784
+            }
+          },
+          "post_0_4h": {
+            "cardiac_chest_pain": {
+              "window_hours": 7207.0,
+              "window_mean": 0.5504,
+              "baseline_mean": 0.5672,
+              "crude_rr": 0.9704
+            },
+            "cardiac_arrest": {
+              "window_hours": 7207.0,
+              "window_mean": 0.0712,
+              "baseline_mean": 0.0815,
+              "crude_rr": 0.8739
+            },
+            "stroke_cva": {
+              "window_hours": 7207.0,
+              "window_mean": 0.0773,
+              "baseline_mean": 0.1084,
+              "crude_rr": 0.7129
+            },
+            "trauma_intox_control": {
+              "window_hours": 7207.0,
+              "window_mean": 1.2928,
+              "baseline_mean": 1.0703,
+              "crude_rr": 1.2078
+            },
+            "low_acuity_control": {
+              "window_hours": 7207.0,
+              "window_mean": 1.2105,
+              "baseline_mean": 1.3083,
+              "crude_rr": 0.9252
+            },
+            "all_ems": {
+              "window_hours": 7207.0,
+              "window_mean": 7.7606,
+              "baseline_mean": 7.4722,
+              "crude_rr": 1.0386
+            }
+          },
+          "next_4_24h": {
+            "cardiac_chest_pain": {
+              "window_hours": 36919.0,
+              "window_mean": 0.5787,
+              "baseline_mean": 0.5672,
+              "crude_rr": 1.0203
+            },
+            "cardiac_arrest": {
+              "window_hours": 36919.0,
+              "window_mean": 0.0854,
+              "baseline_mean": 0.0815,
+              "crude_rr": 1.0485
+            },
+            "stroke_cva": {
+              "window_hours": 36919.0,
+              "window_mean": 0.1124,
+              "baseline_mean": 0.1084,
+              "crude_rr": 1.0366
+            },
+            "trauma_intox_control": {
+              "window_hours": 36919.0,
+              "window_mean": 1.2321,
+              "baseline_mean": 1.0703,
+              "crude_rr": 1.1511
+            },
+            "low_acuity_control": {
+              "window_hours": 36919.0,
+              "window_mean": 1.3736,
+              "baseline_mean": 1.3083,
+              "crude_rr": 1.0499
+            },
+            "all_ems": {
+              "window_hours": 36919.0,
+              "window_mean": 8.1236,
+              "baseline_mean": 7.4722,
+              "crude_rr": 1.0872
+            }
+          },
+          "sb_national_in_game": {
+            "cardiac_chest_pain": {
+              "window_hours": 55.0,
+              "window_mean": 0.6545,
+              "baseline_mean": 0.5672,
+              "crude_rr": 1.154
+            },
+            "cardiac_arrest": {
+              "window_hours": 55.0,
+              "window_mean": 0.1636,
+              "baseline_mean": 0.0815,
+              "crude_rr": 2.009
+            },
+            "stroke_cva": {
+              "window_hours": 55.0,
+              "window_mean": 0.1091,
+              "baseline_mean": 0.1084,
+              "crude_rr": 1.0062
+            },
+            "trauma_intox_control": {
+              "window_hours": 55.0,
+              "window_mean": 1.2,
+              "baseline_mean": 1.0703,
+              "crude_rr": 1.1211
+            },
+            "low_acuity_control": {
+              "window_hours": 55.0,
+              "window_mean": 1.3455,
+              "baseline_mean": 1.3083,
+              "crude_rr": 1.0284
+            },
+            "all_ems": {
+              "window_hours": 55.0,
+              "window_mean": 8.2364,
+              "baseline_mean": 7.4722,
+              "crude_rr": 1.1023
+            }
+          }
+        }
+      },
+      "minneapolis": {
+        "hours": 43819,
+        "dst_fall_back_2hr_rows": 5,
+        "zero_call_hours": 1870,
+        "circadian_peak_hour": {
+          "hour": 17,
+          "mean_all_ems": 4.65
+        },
+        "circadian_trough_hour": {
+          "hour": 5,
+          "mean_all_ems": 2.09
+        },
+        "yearly_totals": {
+          "2021": {
+            "cardiac_chest_pain": 5229,
+            "stroke_cva": 936,
+            "trauma_intox_control": 2824,
+            "all_ems": 29424
+          },
+          "2022": {
+            "cardiac_chest_pain": 5789,
+            "stroke_cva": 903,
+            "trauma_intox_control": 2619,
+            "all_ems": 31078
+          },
+          "2023": {
+            "cardiac_chest_pain": 6069,
+            "stroke_cva": 874,
+            "trauma_intox_control": 2845,
+            "all_ems": 33155
+          },
+          "2024": {
+            "cardiac_chest_pain": 6254,
+            "stroke_cva": 1039,
+            "trauma_intox_control": 3105,
+            "all_ems": 34260
+          },
+          "2025": {
+            "cardiac_chest_pain": 6589,
+            "stroke_cva": 1059,
+            "trauma_intox_control": 2821,
+            "all_ems": 34923
+          }
+        },
+        "stratum_identifiability": {
+          "any_in_game": {
+            "total_strata": 10080,
+            "informative": 2499,
+            "all_exposed": 259
+          },
+          "nfl_in_game": {
+            "total_strata": 10080,
+            "informative": 230,
+            "all_exposed": 2
+          },
+          "playoff_in_game": {
+            "total_strata": 10080,
+            "informative": 190,
+            "all_exposed": 0
+          }
+        },
+        "totals": {
+          "cardiac_chest_pain": 29930,
+          "cardiac_arrest": 0,
+          "stroke_cva": 4811,
+          "trauma_intox_control": 14214,
+          "low_acuity_control": 0,
+          "all_ems": 162840
+        },
+        "nostad_totals": {
+          "cardiac_chest_pain": 24970,
+          "cardiac_arrest": 0,
+          "stroke_cva": 4183,
+          "trauma_intox_control": 12207,
+          "low_acuity_control": 0,
+          "all_ems": 134409
+        },
+        "crude_rate_ratios": {
+          "in_game": {
+            "cardiac_chest_pain": {
+              "window_hours": 5749.0,
+              "window_mean": 0.7469,
+              "baseline_mean": 0.6637,
+              "crude_rr": 1.1255
+            },
+            "stroke_cva": {
+              "window_hours": 5749.0,
+              "window_mean": 0.1261,
+              "baseline_mean": 0.1086,
+              "crude_rr": 1.161
+            },
+            "trauma_intox_control": {
+              "window_hours": 5749.0,
+              "window_mean": 0.4298,
+              "baseline_mean": 0.2867,
+              "crude_rr": 1.499
+            },
+            "all_ems": {
+              "window_hours": 5749.0,
+              "window_mean": 4.3738,
+              "baseline_mean": 3.4938,
+              "crude_rr": 1.2519
+            }
+          },
+          "post_0_4h": {
+            "cardiac_chest_pain": {
+              "window_hours": 5915.0,
+              "window_mean": 0.6779,
+              "baseline_mean": 0.6637,
+              "crude_rr": 1.0215
+            },
+            "stroke_cva": {
+              "window_hours": 5915.0,
+              "window_mean": 0.081,
+              "baseline_mean": 0.1086,
+              "crude_rr": 0.7455
+            },
+            "trauma_intox_control": {
+              "window_hours": 5915.0,
+              "window_mean": 0.3356,
+              "baseline_mean": 0.2867,
+              "crude_rr": 1.1704
+            },
+            "all_ems": {
+              "window_hours": 5915.0,
+              "window_mean": 3.8233,
+              "baseline_mean": 3.4938,
+              "crude_rr": 1.0943
+            }
+          },
+          "next_4_24h": {
+            "cardiac_chest_pain": {
+              "window_hours": 29876.0,
+              "window_mean": 0.6788,
+              "baseline_mean": 0.6637,
+              "crude_rr": 1.0229
+            },
+            "stroke_cva": {
+              "window_hours": 29876.0,
+              "window_mean": 0.1162,
+              "baseline_mean": 0.1086,
+              "crude_rr": 1.0696
+            },
+            "trauma_intox_control": {
+              "window_hours": 29876.0,
+              "window_mean": 0.3239,
+              "baseline_mean": 0.2867,
+              "crude_rr": 1.1298
+            },
+            "all_ems": {
+              "window_hours": 29876.0,
+              "window_mean": 3.6811,
+              "baseline_mean": 3.4938,
+              "crude_rr": 1.0536
+            }
+          },
+          "sb_national_in_game": {
+            "cardiac_chest_pain": {
+              "window_hours": 25.0,
+              "window_mean": 0.68,
+              "baseline_mean": 0.6637,
+              "crude_rr": 1.0246
+            },
+            "stroke_cva": {
+              "window_hours": 25.0,
+              "window_mean": 0.12,
+              "baseline_mean": 0.1086,
+              "crude_rr": 1.1047
+            },
+            "trauma_intox_control": {
+              "window_hours": 25.0,
+              "window_mean": 0.16,
+              "baseline_mean": 0.2867,
+              "crude_rr": 0.558
+            },
+            "all_ems": {
+              "window_hours": 25.0,
+              "window_mean": 3.84,
+              "baseline_mean": 3.4938,
+              "crude_rr": 1.0991
+            }
+          }
+        }
+      },
+      "nyc": {
+        "hours": 96421,
+        "dst_fall_back_2hr_rows": 11,
+        "zero_call_hours": 3,
+        "circadian_peak_hour": {
+          "hour": 15,
+          "mean_all_ems": 222.04
+        },
+        "circadian_trough_hour": {
+          "hour": 5,
+          "mean_all_ems": 86.54
+        },
+        "yearly_totals": {
+          "2015": {
+            "cardiac_chest_pain": 47292,
+            "cardiac_arrest": 20085,
+            "stroke_cva": 18133,
+            "trauma_intox_control": 419059,
+            "low_acuity_control": 294071,
+            "all_ems": 1431618
+          },
+          "2016": {
+            "cardiac_chest_pain": 44667,
+            "cardiac_arrest": 20840,
+            "stroke_cva": 18106,
+            "trauma_intox_control": 418666,
+            "low_acuity_control": 296317,
+            "all_ems": 1436968
+          },
+          "2017": {
+            "cardiac_chest_pain": 96086,
+            "cardiac_arrest": 20085,
+            "stroke_cva": 23231,
+            "trauma_intox_control": 417710,
+            "low_acuity_control": 294278,
+            "all_ems": 1459102
+          },
+          "2018": {
+            "cardiac_chest_pain": 125351,
+            "cardiac_arrest": 18326,
+            "stroke_cva": 25047,
+            "trauma_intox_control": 427149,
+            "low_acuity_control": 309733,
+            "all_ems": 1526548
+          },
+          "2019": {
+            "cardiac_chest_pain": 127975,
+            "cardiac_arrest": 17316,
+            "stroke_cva": 26845,
+            "trauma_intox_control": 421734,
+            "low_acuity_control": 310156,
+            "all_ems": 1528640
+          },
+          "2020": {
+            "cardiac_chest_pain": 144185,
+            "cardiac_arrest": 24026,
+            "stroke_cva": 24168,
+            "trauma_intox_control": 360131,
+            "low_acuity_control": 255743,
+            "all_ems": 1408136
+          },
+          "2021": {
+            "cardiac_chest_pain": 163263,
+            "cardiac_arrest": 21567,
+            "stroke_cva": 21028,
+            "trauma_intox_control": 389806,
+            "low_acuity_control": 254088,
+            "all_ems": 1485918
+          },
+          "2022": {
+            "cardiac_chest_pain": 171071,
+            "cardiac_arrest": 21816,
+            "stroke_cva": 22147,
+            "trauma_intox_control": 424737,
+            "low_acuity_control": 259069,
+            "all_ems": 1576910
+          },
+          "2023": {
+            "cardiac_chest_pain": 175114,
+            "cardiac_arrest": 21357,
+            "stroke_cva": 22574,
+            "trauma_intox_control": 438059,
+            "low_acuity_control": 275983,
+            "all_ems": 1610702
+          },
+          "2024": {
+            "cardiac_chest_pain": 194345,
+            "cardiac_arrest": 22650,
+            "stroke_cva": 23824,
+            "trauma_intox_control": 440595,
+            "low_acuity_control": 276087,
+            "all_ems": 1622439
+          },
+          "2025": {
+            "cardiac_chest_pain": 192975,
+            "cardiac_arrest": 21294,
+            "stroke_cva": 24212,
+            "trauma_intox_control": 426583,
+            "low_acuity_control": 271806,
+            "all_ems": 1603804
+          }
+        },
+        "stratum_identifiability": {
+          "any_in_game": {
+            "total_strata": 22176,
+            "informative": 5379,
+            "all_exposed": 1562
+          },
+          "nfl_in_game": {
+            "total_strata": 22176,
+            "informative": 532,
+            "all_exposed": 89
+          },
+          "playoff_in_game": {
+            "total_strata": 22176,
+            "informative": 724,
+            "all_exposed": 5
+          }
+        },
+        "totals": {
+          "cardiac_chest_pain": 1482324,
+          "cardiac_arrest": 229362,
+          "stroke_cva": 249315,
+          "trauma_intox_control": 4584229,
+          "low_acuity_control": 3097331,
+          "all_ems": 16690785
+        },
+        "nostad_totals": {
+          "cardiac_chest_pain": 1428435,
+          "cardiac_arrest": 222062,
+          "stroke_cva": 242038,
+          "trauma_intox_control": 4395608,
+          "low_acuity_control": 2977326,
+          "all_ems": 16036497
+        },
+        "crude_rate_ratios": {
+          "in_game": {
+            "cardiac_chest_pain": {
+              "window_hours": 17383.0,
+              "window_mean": 16.6671,
+              "baseline_mean": 15.3331,
+              "crude_rr": 1.087
+            },
+            "cardiac_arrest": {
+              "window_hours": 17383.0,
+              "window_mean": 2.5348,
+              "baseline_mean": 2.4525,
+              "crude_rr": 1.0336
+            },
+            "stroke_cva": {
+              "window_hours": 17383.0,
+              "window_mean": 2.7132,
+              "baseline_mean": 2.7117,
+              "crude_rr": 1.0005
+            },
+            "trauma_intox_control": {
+              "window_hours": 17383.0,
+              "window_mean": 59.2539,
+              "baseline_mean": 42.9925,
+              "crude_rr": 1.3782
+            },
+            "low_acuity_control": {
+              "window_hours": 17383.0,
+              "window_mean": 34.1001,
+              "baseline_mean": 32.2054,
+              "crude_rr": 1.0588
+            },
+            "all_ems": {
+              "window_hours": 17383.0,
+              "window_mean": 200.2878,
+              "baseline_mean": 165.7018,
+              "crude_rr": 1.2087
+            }
+          },
+          "post_0_4h": {
+            "cardiac_chest_pain": {
+              "window_hours": 15155.0,
+              "window_mean": 13.0234,
+              "baseline_mean": 15.3331,
+              "crude_rr": 0.8494
+            },
+            "cardiac_arrest": {
+              "window_hours": 15155.0,
+              "window_mean": 1.6837,
+              "baseline_mean": 2.4525,
+              "crude_rr": 0.6865
+            },
+            "stroke_cva": {
+              "window_hours": 15155.0,
+              "window_mean": 1.5858,
+              "baseline_mean": 2.7117,
+              "crude_rr": 0.5848
+            },
+            "trauma_intox_control": {
+              "window_hours": 15155.0,
+              "window_mean": 44.8274,
+              "baseline_mean": 42.9925,
+              "crude_rr": 1.0427
+            },
+            "low_acuity_control": {
+              "window_hours": 15155.0,
+              "window_mean": 27.1878,
+              "baseline_mean": 32.2054,
+              "crude_rr": 0.8442
+            },
+            "all_ems": {
+              "window_hours": 15155.0,
+              "window_mean": 151.0477,
+              "baseline_mean": 165.7018,
+              "crude_rr": 0.9116
+            }
+          },
+          "next_4_24h": {
+            "cardiac_chest_pain": {
+              "window_hours": 76335.0,
+              "window_mean": 15.3406,
+              "baseline_mean": 15.3331,
+              "crude_rr": 1.0005
+            },
+            "cardiac_arrest": {
+              "window_hours": 76335.0,
+              "window_mean": 2.3943,
+              "baseline_mean": 2.4525,
+              "crude_rr": 0.9763
+            },
+            "stroke_cva": {
+              "window_hours": 76335.0,
+              "window_mean": 2.6648,
+              "baseline_mean": 2.7117,
+              "crude_rr": 0.9827
+            },
+            "trauma_intox_control": {
+              "window_hours": 76335.0,
+              "window_mean": 48.1328,
+              "baseline_mean": 42.9925,
+              "crude_rr": 1.1196
+            },
+            "low_acuity_control": {
+              "window_hours": 76335.0,
+              "window_mean": 32.6253,
+              "baseline_mean": 32.2054,
+              "crude_rr": 1.013
+            },
+            "all_ems": {
+              "window_hours": 76335.0,
+              "window_mean": 175.0141,
+              "baseline_mean": 165.7018,
+              "crude_rr": 1.0562
+            }
+          },
+          "sb_national_in_game": {
+            "cardiac_chest_pain": {
+              "window_hours": 55.0,
+              "window_mean": 15.3636,
+              "baseline_mean": 15.3331,
+              "crude_rr": 1.002
+            },
+            "cardiac_arrest": {
+              "window_hours": 55.0,
+              "window_mean": 2.0545,
+              "baseline_mean": 2.4525,
+              "crude_rr": 0.8377
+            },
+            "stroke_cva": {
+              "window_hours": 55.0,
+              "window_mean": 2.4727,
+              "baseline_mean": 2.7117,
+              "crude_rr": 0.9119
+            },
+            "trauma_intox_control": {
+              "window_hours": 55.0,
+              "window_mean": 51.7636,
+              "baseline_mean": 42.9925,
+              "crude_rr": 1.204
+            },
+            "low_acuity_control": {
+              "window_hours": 55.0,
+              "window_mean": 31.7091,
+              "baseline_mean": 32.2054,
+              "crude_rr": 0.9846
+            },
+            "all_ems": {
+              "window_hours": 55.0,
+              "window_mean": 180.7091,
+              "baseline_mean": 165.7018,
+              "crude_rr": 1.0906
+            }
+          }
+        }
+      }
+    }
+  },
+  "panel_daily": {
+    "duplicate_keys": 0,
+    "cities": {
+      "cincinnati": {
+        "total_days": 4018,
+        "valid_days": 4018,
+        "yearly_totals": {
+          "2015": {
+            "cardiac_chest_pain": 4750,
+            "cardiac_arrest": 556,
+            "stroke_cva": 900,
+            "trauma_intox_control": 8901,
+            "low_acuity_control": 9701,
+            "all_ems": 60571
+          },
+          "2016": {
+            "cardiac_chest_pain": 4714,
+            "cardiac_arrest": 362,
+            "stroke_cva": 870,
+            "trauma_intox_control": 10099,
+            "low_acuity_control": 9881,
+            "all_ems": 62351
+          },
+          "2017": {
+            "cardiac_chest_pain": 4959,
+            "cardiac_arrest": 485,
+            "stroke_cva": 892,
+            "trauma_intox_control": 11622,
+            "low_acuity_control": 10336,
+            "all_ems": 66175
+          },
+          "2018": {
+            "cardiac_chest_pain": 5178,
+            "cardiac_arrest": 471,
+            "stroke_cva": 855,
+            "trauma_intox_control": 10466,
+            "low_acuity_control": 11018,
+            "all_ems": 66786
+          },
+          "2019": {
+            "cardiac_chest_pain": 4939,
+            "cardiac_arrest": 500,
+            "stroke_cva": 832,
+            "trauma_intox_control": 10252,
+            "low_acuity_control": 11750,
+            "all_ems": 67960
+          },
+          "2020": {
+            "cardiac_chest_pain": 4114,
+            "cardiac_arrest": 620,
+            "stroke_cva": 880,
+            "trauma_intox_control": 10527,
+            "low_acuity_control": 8509,
+            "all_ems": 65574
+          },
+          "2021": {
+            "cardiac_chest_pain": 4872,
+            "cardiac_arrest": 652,
+            "stroke_cva": 986,
+            "trauma_intox_control": 10248,
+            "low_acuity_control": 12087,
+            "all_ems": 70032
+          },
+          "2022": {
+            "cardiac_chest_pain": 5361,
+            "cardiac_arrest": 816,
+            "stroke_cva": 986,
+            "trauma_intox_control": 9225,
+            "low_acuity_control": 12757,
+            "all_ems": 70216
+          },
+          "2023": {
+            "cardiac_chest_pain": 5302,
+            "cardiac_arrest": 1180,
+            "stroke_cva": 1024,
+            "trauma_intox_control": 8932,
+            "low_acuity_control": 13276,
+            "all_ems": 72440
+          },
+          "2024": {
+            "cardiac_chest_pain": 5508,
+            "cardiac_arrest": 1196,
+            "stroke_cva": 1098,
+            "trauma_intox_control": 10656,
+            "low_acuity_control": 14337,
+            "all_ems": 72550
+          },
+          "2025": {
+            "cardiac_chest_pain": 5677,
+            "cardiac_arrest": 1146,
+            "stroke_cva": 1164,
+            "trauma_intox_control": 10095,
+            "low_acuity_control": 14672,
+            "all_ems": 73636
+          }
+        },
+        "totals": {
+          "cardiac_chest_pain": 55374,
+          "cardiac_arrest": 7984,
+          "stroke_cva": 10487,
+          "trauma_intox_control": 111023,
+          "low_acuity_control": 128324,
+          "all_ems": 748291
+        },
+        "nostad_totals": {
+          "cardiac_chest_pain": 52599,
+          "cardiac_arrest": 7699,
+          "stroke_cva": 10210,
+          "trauma_intox_control": 104682,
+          "low_acuity_control": 122268,
+          "all_ems": 707202
+        },
+        "crude_rate_ratios": {
+          "game_day": {
+            "cardiac_chest_pain": {
+              "window_days": 1800,
+              "window_mean": 13.741,
+              "baseline_mean": 13.668,
+              "crude_rr": 1.0053
+            },
+            "cardiac_arrest": {
+              "window_days": 1800,
+              "window_mean": 2.001,
+              "baseline_mean": 1.975,
+              "crude_rr": 1.0129
+            },
+            "stroke_cva": {
+              "window_days": 1800,
+              "window_mean": 2.598,
+              "baseline_mean": 2.619,
+              "crude_rr": 0.9921
+            },
+            "trauma_intox_control": {
+              "window_days": 1800,
+              "window_mean": 30.123,
+              "baseline_mean": 25.207,
+              "crude_rr": 1.195
+            },
+            "low_acuity_control": {
+              "window_days": 1800,
+              "window_mean": 32.352,
+              "baseline_mean": 31.156,
+              "crude_rr": 1.0384
+            },
+            "all_ems": {
+              "window_days": 1800,
+              "window_mean": 194.578,
+              "baseline_mean": 177.424,
+              "crude_rr": 1.0967
+            }
+          },
+          "next_day": {
+            "cardiac_chest_pain": {
+              "window_days": 1800,
+              "window_mean": 13.899,
+              "baseline_mean": 13.668,
+              "crude_rr": 1.0169
+            },
+            "cardiac_arrest": {
+              "window_days": 1800,
+              "window_mean": 1.996,
+              "baseline_mean": 1.975,
+              "crude_rr": 1.0104
+            },
+            "stroke_cva": {
+              "window_days": 1800,
+              "window_mean": 2.592,
+              "baseline_mean": 2.619,
+              "crude_rr": 0.9898
+            },
+            "trauma_intox_control": {
+              "window_days": 1800,
+              "window_mean": 29.916,
+              "baseline_mean": 25.207,
+              "crude_rr": 1.1868
+            },
+            "low_acuity_control": {
+              "window_days": 1800,
+              "window_mean": 32.648,
+              "baseline_mean": 31.156,
+              "crude_rr": 1.0479
+            },
+            "all_ems": {
+              "window_days": 1800,
+              "window_mean": 194.604,
+              "baseline_mean": 177.424,
+              "crude_rr": 1.0968
+            }
+          },
+          "sb_national_day": {
+            "cardiac_chest_pain": {
+              "window_days": 11,
+              "window_mean": 12.909,
+              "baseline_mean": 13.668,
+              "crude_rr": 0.9445
+            },
+            "cardiac_arrest": {
+              "window_days": 11,
+              "window_mean": 2.182,
+              "baseline_mean": 1.975,
+              "crude_rr": 1.1047
+            },
+            "stroke_cva": {
+              "window_days": 11,
+              "window_mean": 2.364,
+              "baseline_mean": 2.619,
+              "crude_rr": 0.9025
+            },
+            "trauma_intox_control": {
+              "window_days": 11,
+              "window_mean": 24.273,
+              "baseline_mean": 25.207,
+              "crude_rr": 0.9629
+            },
+            "low_acuity_control": {
+              "window_days": 11,
+              "window_mean": 28.636,
+              "baseline_mean": 31.156,
+              "crude_rr": 0.9191
+            },
+            "all_ems": {
+              "window_days": 11,
+              "window_mean": 164.909,
+              "baseline_mean": 177.424,
+              "crude_rr": 0.9295
+            }
+          }
+        }
+      },
+      "milwaukee": {
+        "total_days": 3287,
+        "valid_days": 3274,
+        "yearly_totals": {
+          "2015": {
+            "cardiac_chest_pain": 7018,
+            "cardiac_arrest": 586,
+            "stroke_cva": 925,
+            "trauma_intox_control": 12168,
+            "low_acuity_control": 12860,
+            "all_ems": 94745
+          },
+          "2016": {
+            "cardiac_chest_pain": 6636,
+            "cardiac_arrest": 1134,
+            "stroke_cva": 1063,
+            "trauma_intox_control": 14614,
+            "low_acuity_control": 20301,
+            "all_ems": 112879
+          },
+          "2017": {
+            "cardiac_chest_pain": 6683,
+            "cardiac_arrest": 1276,
+            "stroke_cva": 1014,
+            "trauma_intox_control": 15134,
+            "low_acuity_control": 20237,
+            "all_ems": 112248
+          },
+          "2018": {
+            "cardiac_chest_pain": 7700,
+            "cardiac_arrest": 1255,
+            "stroke_cva": 995,
+            "trauma_intox_control": 15699,
+            "low_acuity_control": 22536,
+            "all_ems": 120782
+          },
+          "2019": {
+            "cardiac_chest_pain": 7098,
+            "cardiac_arrest": 1353,
+            "stroke_cva": 997,
+            "trauma_intox_control": 13466,
+            "low_acuity_control": 19968,
+            "all_ems": 110987
+          },
+          "2020": {
+            "cardiac_chest_pain": 6438,
+            "cardiac_arrest": 1341,
+            "stroke_cva": 1006,
+            "trauma_intox_control": 12348,
+            "low_acuity_control": 13441,
+            "all_ems": 79532
+          },
+          "2021": {
+            "cardiac_chest_pain": 5923,
+            "cardiac_arrest": 1241,
+            "stroke_cva": 751,
+            "trauma_intox_control": 5985,
+            "low_acuity_control": 12990,
+            "all_ems": 65024
+          },
+          "2022": {
+            "cardiac_chest_pain": 6730,
+            "cardiac_arrest": 1221,
+            "stroke_cva": 745,
+            "trauma_intox_control": 5357,
+            "low_acuity_control": 16591,
+            "all_ems": 73004
+          },
+          "2023": {
+            "cardiac_chest_pain": 8037,
+            "cardiac_arrest": 1212,
+            "stroke_cva": 926,
+            "trauma_intox_control": 10951,
+            "low_acuity_control": 16610,
+            "all_ems": 90200
+          }
+        },
+        "totals": {
+          "cardiac_chest_pain": 62263,
+          "cardiac_arrest": 10619,
+          "stroke_cva": 8422,
+          "trauma_intox_control": 105722,
+          "low_acuity_control": 155534,
+          "all_ems": 859401
+        },
+        "nostad_totals": {
+          "cardiac_chest_pain": 60709,
+          "cardiac_arrest": 10374,
+          "stroke_cva": 8258,
+          "trauma_intox_control": 103590,
+          "low_acuity_control": 152616,
+          "all_ems": 841227
+        },
+        "crude_rate_ratios": {
+          "game_day": {
+            "cardiac_chest_pain": {
+              "window_days": 2109,
+              "window_mean": 19.012,
+              "baseline_mean": 18.603,
+              "crude_rr": 1.022
+            },
+            "cardiac_arrest": {
+              "window_days": 2109,
+              "window_mean": 3.164,
+              "baseline_mean": 3.42,
+              "crude_rr": 0.9252
+            },
+            "stroke_cva": {
+              "window_days": 2109,
+              "window_mean": 2.547,
+              "baseline_mean": 2.73,
+              "crude_rr": 0.933
+            },
+            "trauma_intox_control": {
+              "window_days": 2109,
+              "window_mean": 33.266,
+              "baseline_mean": 32.684,
+              "crude_rr": 1.0178
+            },
+            "low_acuity_control": {
+              "window_days": 2109,
+              "window_mean": 48.294,
+              "baseline_mean": 44.102,
+              "crude_rr": 1.095
+            },
+            "all_ems": {
+              "window_days": 2109,
+              "window_mean": 268.16,
+              "baseline_mean": 248.198,
+              "crude_rr": 1.0804
+            }
+          },
+          "next_day": {
+            "cardiac_chest_pain": {
+              "window_days": 2106,
+              "window_mean": 19.011,
+              "baseline_mean": 18.603,
+              "crude_rr": 1.0219
+            },
+            "cardiac_arrest": {
+              "window_days": 2106,
+              "window_mean": 3.25,
+              "baseline_mean": 3.42,
+              "crude_rr": 0.9502
+            },
+            "stroke_cva": {
+              "window_days": 2106,
+              "window_mean": 2.551,
+              "baseline_mean": 2.73,
+              "crude_rr": 0.9346
+            },
+            "trauma_intox_control": {
+              "window_days": 2106,
+              "window_mean": 32.921,
+              "baseline_mean": 32.684,
+              "crude_rr": 1.0073
+            },
+            "low_acuity_control": {
+              "window_days": 2106,
+              "window_mean": 48.294,
+              "baseline_mean": 44.102,
+              "crude_rr": 1.0951
+            },
+            "all_ems": {
+              "window_days": 2106,
+              "window_mean": 267.508,
+              "baseline_mean": 248.198,
+              "crude_rr": 1.0778
+            }
+          },
+          "sb_national_day": {
+            "cardiac_chest_pain": {
+              "window_days": 9,
+              "window_mean": 19.222,
+              "baseline_mean": 18.603,
+              "crude_rr": 1.0333
+            },
+            "cardiac_arrest": {
+              "window_days": 9,
+              "window_mean": 3.333,
+              "baseline_mean": 3.42,
+              "crude_rr": 0.9747
+            },
+            "stroke_cva": {
+              "window_days": 9,
+              "window_mean": 2.0,
+              "baseline_mean": 2.73,
+              "crude_rr": 0.7327
+            },
+            "trauma_intox_control": {
+              "window_days": 9,
+              "window_mean": 24.0,
+              "baseline_mean": 32.684,
+              "crude_rr": 0.7343
+            },
+            "low_acuity_control": {
+              "window_days": 9,
+              "window_mean": 42.0,
+              "baseline_mean": 44.102,
+              "crude_rr": 0.9523
+            },
+            "all_ems": {
+              "window_days": 9,
+              "window_mean": 246.222,
+              "baseline_mean": 248.198,
+              "crude_rr": 0.992
+            }
+          }
+        }
+      },
+      "minneapolis": {
+        "total_days": 1826,
+        "valid_days": 1826,
+        "yearly_totals": {
+          "2021": {
+            "cardiac_chest_pain": 5229,
+            "stroke_cva": 936,
+            "trauma_intox_control": 2824,
+            "all_ems": 29424
+          },
+          "2022": {
+            "cardiac_chest_pain": 5789,
+            "stroke_cva": 903,
+            "trauma_intox_control": 2619,
+            "all_ems": 31078
+          },
+          "2023": {
+            "cardiac_chest_pain": 6069,
+            "stroke_cva": 874,
+            "trauma_intox_control": 2845,
+            "all_ems": 33155
+          },
+          "2024": {
+            "cardiac_chest_pain": 6254,
+            "stroke_cva": 1039,
+            "trauma_intox_control": 3105,
+            "all_ems": 34260
+          },
+          "2025": {
+            "cardiac_chest_pain": 6589,
+            "stroke_cva": 1059,
+            "trauma_intox_control": 2821,
+            "all_ems": 34923
+          }
+        },
+        "totals": {
+          "cardiac_chest_pain": 29930,
+          "cardiac_arrest": 0,
+          "stroke_cva": 4811,
+          "trauma_intox_control": 14214,
+          "low_acuity_control": 0,
+          "all_ems": 162840
+        },
+        "nostad_totals": {
+          "cardiac_chest_pain": 24970,
+          "cardiac_arrest": 0,
+          "stroke_cva": 4183,
+          "trauma_intox_control": 12207,
+          "low_acuity_control": 0,
+          "all_ems": 134409
+        },
+        "crude_rate_ratios": {
+          "game_day": {
+            "cardiac_chest_pain": {
+              "window_days": 1425,
+              "window_mean": 16.298,
+              "baseline_mean": 16.627,
+              "crude_rr": 0.9802
+            },
+            "stroke_cva": {
+              "window_days": 1425,
+              "window_mean": 2.615,
+              "baseline_mean": 2.48,
+              "crude_rr": 1.0546
+            },
+            "trauma_intox_control": {
+              "window_days": 1425,
+              "window_mean": 7.834,
+              "baseline_mean": 8.547,
+              "crude_rr": 0.9166
+            },
+            "all_ems": {
+              "window_days": 1425,
+              "window_mean": 89.204,
+              "baseline_mean": 89.267,
+              "crude_rr": 0.9993
+            }
+          },
+          "next_day": {
+            "cardiac_chest_pain": {
+              "window_days": 1424,
+              "window_mean": 16.324,
+              "baseline_mean": 16.627,
+              "crude_rr": 0.9818
+            },
+            "stroke_cva": {
+              "window_days": 1424,
+              "window_mean": 2.673,
+              "baseline_mean": 2.48,
+              "crude_rr": 1.078
+            },
+            "trauma_intox_control": {
+              "window_days": 1424,
+              "window_mean": 7.885,
+              "baseline_mean": 8.547,
+              "crude_rr": 0.9226
+            },
+            "all_ems": {
+              "window_days": 1424,
+              "window_mean": 89.218,
+              "baseline_mean": 89.267,
+              "crude_rr": 0.9995
+            }
+          },
+          "sb_national_day": {
+            "cardiac_chest_pain": {
+              "window_days": 5,
+              "window_mean": 14.4,
+              "baseline_mean": 16.627,
+              "crude_rr": 0.8661
+            },
+            "stroke_cva": {
+              "window_days": 5,
+              "window_mean": 1.8,
+              "baseline_mean": 2.48,
+              "crude_rr": 0.7258
+            },
+            "trauma_intox_control": {
+              "window_days": 5,
+              "window_mean": 5.6,
+              "baseline_mean": 8.547,
+              "crude_rr": 0.6552
+            },
+            "all_ems": {
+              "window_days": 5,
+              "window_mean": 76.0,
+              "baseline_mean": 89.267,
+              "crude_rr": 0.8514
+            }
+          }
+        }
+      },
+      "nyc": {
+        "total_days": 4018,
+        "valid_days": 4018,
+        "yearly_totals": {
+          "2015": {
+            "cardiac_chest_pain": 47292,
+            "cardiac_arrest": 20085,
+            "stroke_cva": 18133,
+            "trauma_intox_control": 419059,
+            "low_acuity_control": 294071,
+            "all_ems": 1431618
+          },
+          "2016": {
+            "cardiac_chest_pain": 44667,
+            "cardiac_arrest": 20840,
+            "stroke_cva": 18106,
+            "trauma_intox_control": 418666,
+            "low_acuity_control": 296317,
+            "all_ems": 1436968
+          },
+          "2017": {
+            "cardiac_chest_pain": 96086,
+            "cardiac_arrest": 20085,
+            "stroke_cva": 23231,
+            "trauma_intox_control": 417710,
+            "low_acuity_control": 294278,
+            "all_ems": 1459102
+          },
+          "2018": {
+            "cardiac_chest_pain": 125351,
+            "cardiac_arrest": 18326,
+            "stroke_cva": 25047,
+            "trauma_intox_control": 427149,
+            "low_acuity_control": 309733,
+            "all_ems": 1526548
+          },
+          "2019": {
+            "cardiac_chest_pain": 127975,
+            "cardiac_arrest": 17316,
+            "stroke_cva": 26845,
+            "trauma_intox_control": 421734,
+            "low_acuity_control": 310156,
+            "all_ems": 1528640
+          },
+          "2020": {
+            "cardiac_chest_pain": 144185,
+            "cardiac_arrest": 24026,
+            "stroke_cva": 24168,
+            "trauma_intox_control": 360131,
+            "low_acuity_control": 255743,
+            "all_ems": 1408136
+          },
+          "2021": {
+            "cardiac_chest_pain": 163263,
+            "cardiac_arrest": 21567,
+            "stroke_cva": 21028,
+            "trauma_intox_control": 389806,
+            "low_acuity_control": 254088,
+            "all_ems": 1485918
+          },
+          "2022": {
+            "cardiac_chest_pain": 171071,
+            "cardiac_arrest": 21816,
+            "stroke_cva": 22147,
+            "trauma_intox_control": 424737,
+            "low_acuity_control": 259069,
+            "all_ems": 1576910
+          },
+          "2023": {
+            "cardiac_chest_pain": 175114,
+            "cardiac_arrest": 21357,
+            "stroke_cva": 22574,
+            "trauma_intox_control": 438059,
+            "low_acuity_control": 275983,
+            "all_ems": 1610702
+          },
+          "2024": {
+            "cardiac_chest_pain": 194345,
+            "cardiac_arrest": 22650,
+            "stroke_cva": 23824,
+            "trauma_intox_control": 440595,
+            "low_acuity_control": 276087,
+            "all_ems": 1622439
+          },
+          "2025": {
+            "cardiac_chest_pain": 192975,
+            "cardiac_arrest": 21294,
+            "stroke_cva": 24212,
+            "trauma_intox_control": 426583,
+            "low_acuity_control": 271806,
+            "all_ems": 1603804
+          }
+        },
+        "totals": {
+          "cardiac_chest_pain": 1482324,
+          "cardiac_arrest": 229362,
+          "stroke_cva": 249315,
+          "trauma_intox_control": 4584229,
+          "low_acuity_control": 3097331,
+          "all_ems": 16690785
+        },
+        "nostad_totals": {
+          "cardiac_chest_pain": 1428435,
+          "cardiac_arrest": 222062,
+          "stroke_cva": 242038,
+          "trauma_intox_control": 4395608,
+          "low_acuity_control": 2977326,
+          "all_ems": 16036497
+        },
+        "crude_rate_ratios": {
+          "game_day": {
+            "cardiac_chest_pain": {
+              "window_days": 3505,
+              "window_mean": 364.152,
+              "baseline_mean": 408.579,
+              "crude_rr": 0.8913
+            },
+            "cardiac_arrest": {
+              "window_days": 3505,
+              "window_mean": 56.019,
+              "baseline_mean": 72.733,
+              "crude_rr": 0.7702
+            },
+            "stroke_cva": {
+              "window_days": 3505,
+              "window_mean": 61.747,
+              "baseline_mean": 63.454,
+              "crude_rr": 0.9731
+            },
+            "trauma_intox_control": {
+              "window_days": 3505,
+              "window_mean": 1153.399,
+              "baseline_mean": 979.396,
+              "crude_rr": 1.1777
+            },
+            "low_acuity_control": {
+              "window_days": 3505,
+              "window_mean": 773.38,
+              "baseline_mean": 724.354,
+              "crude_rr": 1.0677
+            },
+            "all_ems": {
+              "window_days": 3505,
+              "window_mean": 4165.63,
+              "baseline_mean": 3955.429,
+              "crude_rr": 1.0531
+            }
+          },
+          "next_day": {
+            "cardiac_chest_pain": {
+              "window_days": 3504,
+              "window_mean": 364.961,
+              "baseline_mean": 408.579,
+              "crude_rr": 0.8932
+            },
+            "cardiac_arrest": {
+              "window_days": 3504,
+              "window_mean": 56.167,
+              "baseline_mean": 72.733,
+              "crude_rr": 0.7722
+            },
+            "stroke_cva": {
+              "window_days": 3504,
+              "window_mean": 61.902,
+              "baseline_mean": 63.454,
+              "crude_rr": 0.9755
+            },
+            "trauma_intox_control": {
+              "window_days": 3504,
+              "window_mean": 1153.365,
+              "baseline_mean": 979.396,
+              "crude_rr": 1.1776
+            },
+            "low_acuity_control": {
+              "window_days": 3504,
+              "window_mean": 774.756,
+              "baseline_mean": 724.354,
+              "crude_rr": 1.0696
+            },
+            "all_ems": {
+              "window_days": 3504,
+              "window_mean": 4169.511,
+              "baseline_mean": 3955.429,
+              "crude_rr": 1.0541
+            }
+          },
+          "sb_national_day": {
+            "cardiac_chest_pain": {
+              "window_days": 11,
+              "window_mean": 321.0,
+              "baseline_mean": 408.579,
+              "crude_rr": 0.7856
+            },
+            "cardiac_arrest": {
+              "window_days": 11,
+              "window_mean": 53.455,
+              "baseline_mean": 72.733,
+              "crude_rr": 0.7349
+            },
+            "stroke_cva": {
+              "window_days": 11,
+              "window_mean": 53.727,
+              "baseline_mean": 63.454,
+              "crude_rr": 0.8467
+            },
+            "trauma_intox_control": {
+              "window_days": 11,
+              "window_mean": 1031.455,
+              "baseline_mean": 979.396,
+              "crude_rr": 1.0532
+            },
+            "low_acuity_control": {
+              "window_days": 11,
+              "window_mean": 741.273,
+              "baseline_mean": 724.354,
+              "crude_rr": 1.0234
+            },
+            "all_ems": {
+              "window_days": 11,
+              "window_mean": 3766.818,
+              "baseline_mean": 3955.429,
+              "crude_rr": 0.9523
+            }
+          }
+        }
+      }
+    }
+  }
+}

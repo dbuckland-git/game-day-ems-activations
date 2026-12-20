@@ -1,0 +1,345 @@
+{
+  "generated_at_utc": "2026-12-18T16:51:56.214491+00:00",
+  "cincinnati": {
+    "years": {
+      "2015": {
+        "rows_read": 80214,
+        "ems_kept": 60571,
+        "recovered_via_fallback": 0
+      },
+      "2016": {
+        "rows_read": 80773,
+        "ems_kept": 62351,
+        "recovered_via_fallback": 0
+      },
+      "2017": {
+        "rows_read": 85973,
+        "ems_kept": 66175,
+        "recovered_via_fallback": 0
+      },
+      "2018": {
+        "rows_read": 86802,
+        "ems_kept": 66786,
+        "recovered_via_fallback": 9
+      },
+      "2019": {
+        "rows_read": 87213,
+        "ems_kept": 67960,
+        "recovered_via_fallback": 8
+      },
+      "2020": {
+        "rows_read": 83069,
+        "ems_kept": 65574,
+        "recovered_via_fallback": 101
+      },
+      "2021": {
+        "rows_read": 89738,
+        "ems_kept": 70032,
+        "recovered_via_fallback": 111
+      },
+      "2022": {
+        "rows_read": 94455,
+        "ems_kept": 70216,
+        "recovered_via_fallback": 333
+      },
+      "2023": {
+        "rows_read": 96072,
+        "ems_kept": 72440,
+        "recovered_via_fallback": 25847
+      },
+      "2024": {
+        "rows_read": 97225,
+        "ems_kept": 72550,
+        "recovered_via_fallback": 68184
+      },
+      "2025": {
+        "rows_read": 97881,
+        "ems_kept": 73636,
+        "recovered_via_fallback": 68601
+      }
+    },
+    "classification_source": {
+      "group": 585097,
+      "excluded_non_medical": 158468,
+      "excluded_other_group": 13030,
+      "excluded_fire_only": 19463,
+      "excluded_non_medical_tid": 33804,
+      "fallback_tid_desc": 163194,
+      "unmapped_null_group": 6359
+    },
+    "unmapped_null_group_top15": [
+      [
+        "=TASER - (C)",
+        441
+      ],
+      [
+        "CUT - (C) =",
+        380
+      ],
+      [
+        "=FADV",
+        379
+      ],
+      [
+        "=STRUCT - (C)",
+        361
+      ],
+      [
+        "HYDR - 53O3",
+        357
+      ],
+      [
+        "FIRE",
+        329
+      ],
+      [
+        "ANIMATK - (C) =",
+        270
+      ],
+      [
+        "=HYDR",
+        227
+      ],
+      [
+        "BLDG - (C) 77D6",
+        186
+      ],
+      [
+        "=CUT - (C)",
+        174
+      ],
+      [
+        "=FTRACC - (C)",
+        163
+      ],
+      [
+        "=BLDG - (C)",
+        158
+      ],
+      [
+        "=HIRISK - (C)",
+        153
+      ],
+      [
+        "OUTLET - 55B5 APPLIANCE",
+        152
+      ],
+      [
+        "RAPEI - (C) =",
+        138
+      ]
+    ],
+    "total_rows_read": 979415,
+    "total_ems_kept": 748291,
+    "stadium_rows": 41089
+  },
+  "minneapolis": {
+    "total_rows_read": 328761,
+    "kept_initial": 162840,
+    "kept_final": 164367,
+    "stadium_rows": 56370,
+    "by_year_final_all_ems": {
+      "2021": 29769,
+      "2022": 31477,
+      "2023": 33437,
+      "2024": 34488,
+      "2025": 35196
+    }
+  },
+  "nyc": {
+    "soql_case_supported": true,
+    "years": {
+      "2015": {
+        "hours": 8758,
+        "all_ems_initial": 1431618,
+        "stadium_zip_ems": 51362
+      },
+      "2016": {
+        "hours": 8783,
+        "all_ems_initial": 1436968,
+        "stadium_zip_ems": 54109
+      },
+      "2017": {
+        "hours": 8759,
+        "all_ems_initial": 1459102,
+        "stadium_zip_ems": 55209
+      },
+      "2018": {
+        "hours": 8759,
+        "all_ems_initial": 1526548,
+        "stadium_zip_ems": 59600
+      },
+      "2019": {
+        "hours": 8759,
+        "all_ems_initial": 1528640,
+        "stadium_zip_ems": 61622
+      },
+      "2020": {
+        "hours": 8782,
+        "all_ems_initial": 1408136,
+        "stadium_zip_ems": 54305
+      },
+      "2021": {
+        "hours": 8759,
+        "all_ems_initial": 1485918,
+        "stadium_zip_ems": 59961
+      },
+      "2022": {
+        "hours": 8758,
+        "all_ems_initial": 1576910,
+        "stadium_zip_ems": 61663
+      },
+      "2023": {
+        "hours": 8759,
+        "all_ems_initial": 1610702,
+        "stadium_zip_ems": 65748
+      },
+      "2024": {
+        "hours": 8783,
+        "all_ems_initial": 1622439,
+        "stadium_zip_ems": 65834
+      },
+      "2025": {
+        "hours": 8759,
+        "all_ems_initial": 1603804,
+        "stadium_zip_ems": 64875
+      }
+    }
+  },
+  "milwaukee": {
+    "files_inspected": [
+      {
+        "resource_id": "9ab724f8",
+        "name": "2015",
+        "file": "mfd_2015_9ab724f8.csv",
+        "sha256": "3a660aa78c0b5a1d37ab019eef4cea06d2fc86d2d5c5f56e2f8ff6dc828fa279",
+        "valid_rows": 116042,
+        "min_date": "2015-01-01",
+        "max_date": "2015-12-31",
+        "years_present": {
+          "2015": 116042
+        }
+      },
+      {
+        "resource_id": "7844c7a6",
+        "name": "2016",
+        "file": "mfd_2016_7844c7a6.csv",
+        "sha256": "6fc4bf35e14bf6e446150e46a17b7333227f43a7f668809a04409e506fa780a4",
+        "valid_rows": 118605,
+        "min_date": "2016-01-01",
+        "max_date": "2016-12-31",
+        "years_present": {
+          "2016": 118605
+        }
+      },
+      {
+        "resource_id": "ebe5461b",
+        "name": "2017",
+        "file": "mfd_2017_ebe5461b.csv",
+        "sha256": "f963d7b2a8625b02d7c31a4cbb440bb784d26a8f76aea4530d2d8f3dc10af522",
+        "valid_rows": 118381,
+        "min_date": "2017-01-01",
+        "max_date": "2017-12-31",
+        "years_present": {
+          "2017": 118381
+        }
+      },
+      {
+        "resource_id": "60778992",
+        "name": "2018",
+        "file": "mfd_2018_60778992.csv",
+        "sha256": "3a19c09bc203ac219038c4ffacc86a15816bdfddf1efc0c14030ea2108ffa218",
+        "valid_rows": 127850,
+        "min_date": "2018-01-01",
+        "max_date": "2018-12-30",
+        "years_present": {
+          "2018": 127850
+        }
+      },
+      {
+        "resource_id": "dfc25385",
+        "name": "2019",
+        "file": "mfd_2019_dfc25385.csv",
+        "sha256": "bf9b566f322a5a6af2e3afac2db39d56b1b2a02a32403417a01cb1869c8c1314",
+        "valid_rows": 117714,
+        "min_date": "2019-01-01",
+        "max_date": "2019-12-19",
+        "years_present": {
+          "2019": 117714
+        }
+      },
+      {
+        "resource_id": "584ac12e",
+        "name": "2020",
+        "file": "mfd_2020_584ac12e.csv",
+        "sha256": "e57c8262f93d4f5562aed669def5555cabd09172e270be02eda64e6f1c3b74d0",
+        "valid_rows": 89981,
+        "min_date": "2020-01-01",
+        "max_date": "2020-12-31",
+        "years_present": {
+          "2020": 89981
+        }
+      },
+      {
+        "resource_id": "ae5fc436",
+        "name": "2021",
+        "file": "mfd_2021_ae5fc436.csv",
+        "sha256": "de57e55b56b477e00a20bc1040b739c8e9357db921243e367c16157317f4a6f9",
+        "valid_rows": 92917,
+        "min_date": "2021-01-01",
+        "max_date": "2023-12-31",
+        "years_present": {
+          "2021": 78259,
+          "2023": 14658
+        }
+      },
+      {
+        "resource_id": "2cb30385",
+        "name": "2022",
+        "file": "mfd_2022_2cb30385.csv",
+        "sha256": "78b61f5b374116f4b296a543e62bf2ed33276fea94b05ccb17cfce7c57778470",
+        "valid_rows": 103315,
+        "min_date": "2022-01-01",
+        "max_date": "2023-12-31",
+        "years_present": {
+          "2022": 88657,
+          "2023": 14658
+        }
+      },
+      {
+        "resource_id": "9a333fe8",
+        "name": "2023",
+        "file": "mfd_2023_9a333fe8.csv",
+        "sha256": "3cfcec344b9bbba3ea63060887907263c7422c677f3ce82d1461fbacf7400529",
+        "valid_rows": 107096,
+        "min_date": "2023-01-01",
+        "max_date": "2023-12-31",
+        "years_present": {
+          "2023": 107096
+        }
+      }
+    ],
+    "authoritative_year_mapping": {
+      "2015": "mfd_2015_9ab724f8.csv",
+      "2016": "mfd_2016_7844c7a6.csv",
+      "2017": "mfd_2017_ebe5461b.csv",
+      "2018": "mfd_2018_60778992.csv",
+      "2019": "mfd_2019_dfc25385.csv",
+      "2020": "mfd_2020_584ac12e.csv",
+      "2021": "mfd_2021_ae5fc436.csv",
+      "2022": "mfd_2022_2cb30385.csv",
+      "2023": "mfd_2023_9a333fe8.csv"
+    },
+    "ems_kept_by_year_final": {
+      "2015": 94745,
+      "2016": 112879,
+      "2017": 112248,
+      "2018": 120782,
+      "2019": 110987,
+      "2020": 79532,
+      "2021": 65024,
+      "2022": 73004,
+      "2023": 90200
+    }
+  }
+}
