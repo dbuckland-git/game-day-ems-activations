@@ -1,7 +1,10 @@
 # Acute Cardiovascular, Cerebrovascular, and Behavioral EMS Activations During Major U.S. Professional Sporting Events
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467017.svg)](https://doi.org/10.5281/zenodo.25467017)
+
 **Author:** Daniel M. Buckland (ORCID: [0000-0001-5274-3840](https://orcid.org/0000-0001-5274-3840))
 
+* **DOI:** https://doi.org/10.5281/zenodo.25467017
 * **Interactive Web Preprint:** https://dbuckland-git.github.io/game-day-ems-activations/
 * **Preprint PDF:** [docs/manuscript_preprint.pdf](docs/manuscript_preprint.pdf) (live once published: https://dbuckland-git.github.io/game-day-ems-activations/manuscript_preprint.pdf)
 * **Standalone HTML:** [docs/index.html](docs/index.html)
@@ -90,11 +93,11 @@ python scripts/build_manuscript_html.py
 
 ---
 
-## Minting a Permanent DOI (Optional)
+## How to Cite
 
-1. Push this repository to `https://github.com/dbuckland-git/game-day-ems-activations`.
-2. Enable **GitHub Pages** (`Settings → Pages → Deploy from a branch → main / /docs`) to publish the interactive webpage and PDF.
-3. Connect the repository in **Zenodo** (`Settings → GitHub`), flip the repository toggle on, and publish a GitHub Release (`v1.0.0`) to mint a permanent versioned + concept DataCite DOI automatically.
+> Buckland DM. *Acute Cardiovascular, Cerebrovascular, and Behavioral Emergency Medical Services Activations During Major U.S. Professional Sporting Events: A Multi-City Time-Stratified Case-Crossover Analysis.* Zenodo. 2026. doi: [10.5281/zenodo.25467017](https://doi.org/10.5281/zenodo.25467017).
+
+Machine-readable citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ---
 

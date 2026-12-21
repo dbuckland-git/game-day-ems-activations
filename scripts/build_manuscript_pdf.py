@@ -193,7 +193,7 @@ class NumberedCanvas(canvas.Canvas):
         self.line(margin, 0.52 * inch, width - margin, 0.52 * inch)
         self.setFont("Sans", 7.8)
         self.setFillColor(SLATE)
-        self.drawString(margin, 0.36 * inch, "Multi-City Prehospital EMS Activations — Brief Research Report")
+        self.drawString(margin, 0.36 * inch, "Multi-City Prehospital EMS Activations — Preprint · DOI: 10.5281/zenodo.25467017")
         self.drawRightString(width - margin, 0.36 * inch, f"Page {page_num} of {page_count}")
         self.restoreState()
 

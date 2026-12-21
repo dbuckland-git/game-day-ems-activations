@@ -2,6 +2,8 @@
 
 **Author:** Daniel M. Buckland (ORCID: [0000-0001-5274-3840](https://orcid.org/0000-0001-5274-3840))
 
+**DOI:** [10.5281/zenodo.25467017](https://doi.org/10.5281/zenodo.25467017)
+
 **Running Title:** Sporting Events and Multi-City Prehospital EMS Activations
 
 **Format:** Brief Research Report

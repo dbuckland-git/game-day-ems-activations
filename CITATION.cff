@@ -7,6 +7,7 @@ authors:
     given-names: Daniel M.
     orcid: "https://orcid.org/0000-0001-5274-3840"
 date-released: "2026-12-20"
+doi: "10.5281/zenodo.25467017"
 repository-code: "https://github.com/dbuckland-git/game-day-ems-activations"
 url: "https://dbuckland-git.github.io/game-day-ems-activations/"
 license: MIT

@@ -27,6 +27,8 @@ PAGES_URL = "https://dbuckland-git.github.io/game-day-ems-activations/"
 PDF_URL = f"{PAGES_URL}manuscript_preprint.pdf"
 ORCID_ID = "0000-0001-5274-3840"
 ORCID_URL = f"https://orcid.org/{ORCID_ID}"
+DOI = "10.5281/zenodo.25467017"
+DOI_URL = f"https://doi.org/{DOI}"
 
 TOKEN_RE = re.compile(
     r"(`[^`]+`|\$[^$]+\$|\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\)|https?://[^\s<>)\]]+(?<![.,;:]))"
@@ -295,6 +297,7 @@ def build_html() -> None:
   <meta name="citation_author" content="Daniel M. Buckland">
   <meta name="citation_author_orcid" content="{ORCID_ID}">
   <meta name="citation_publication_date" content="2026/12/20">
+  <meta name="citation_doi" content="{DOI}">
   <meta name="citation_pdf_url" content="{PDF_URL}">
   <meta property="og:title" content="{html.escape(title_plain, quote=True)}">
   <meta property="og:type" content="article">
@@ -558,6 +561,7 @@ def build_html() -> None:
 
     <div class="action-bar">
       <a class="btn btn-primary" href="manuscript_preprint.pdf" target="_blank" rel="noopener">Download Preprint PDF</a>
+      <a class="btn btn-secondary" href="{DOI_URL}" target="_blank" rel="noopener noreferrer">DOI: {DOI}</a>
       <a class="btn btn-secondary" href="{REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
       <a class="btn btn-secondary" href="{ORCID_URL}" target="_blank" rel="noopener noreferrer">ORCID: {ORCID_ID}</a>
     </div>
@@ -614,7 +618,7 @@ def build_html() -> None:
     </section>
 
     <footer class="page-footer">
-      <span>Daniel M. Buckland (<a href="{ORCID_URL}" target="_blank" rel="noopener noreferrer">ORCID {ORCID_ID}</a>)</span>
+      <span>Daniel M. Buckland (<a href="{ORCID_URL}" target="_blank" rel="noopener noreferrer">ORCID {ORCID_ID}</a>) &middot; <a href="{DOI_URL}" target="_blank" rel="noopener noreferrer">DOI: {DOI}</a></span>
       <span><a href="{REPO_URL}" target="_blank" rel="noopener noreferrer">Source Code &amp; Data Repository</a> &middot; <a href="manuscript_preprint.pdf">Preprint PDF</a></span>
     </footer>
   </main>
